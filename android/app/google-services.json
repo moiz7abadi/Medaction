@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1034221798859",
+    "project_id": "mdot-88",
+    "storage_bucket": "mdot-88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034221798859:android:e32e80a1301134808a224e",
+        "android_client_info": {
+          "package_name": "com.mdot88.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzdevuYzxdCHsroZA9tap5y6hKSPtylP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
