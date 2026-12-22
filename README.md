@@ -1,16 +1,22 @@
-# project
+# Medaction - Medication Reminder & Medical Records App
 
-A new Flutter project.
+Graduation Project - Flutter Application to help users manage medications, schedule reminders, and track their medication routines.
 
-## Getting Started
+## Features
+- User authentication using Firebase Authentication
+- Guest mode access
+- Add and manage medications
+- Schedule medication reminders
+- Local notifications for medication schedules
+- Store medication data using SQLite
+- Medication history and records
+- Calendar integration
+- State management using Provider
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies
+- Flutter - Cross-platform development
+- Dart - Programming language
+- Firebase Authentication - User authentication
+- SQLite - Local database
+- Provider - State management
+- Flutter Local Notifications - Scheduled reminders
